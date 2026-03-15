@@ -1,0 +1,35 @@
+class AppStrings {
+  static const String appName = "BTG Funds";
+  static const String availableFunds = "Fondos disponibles";
+  static const String noFundsFound = "No se encontraron fondos";
+  static const String subscribed = "Suscrito";
+  static const String notSubscribed = "No suscrito";
+  static const String valueMinimum = "Valor mínimo";
+  static const String category = "Categoría";
+  static const String state = "Estado";
+  static const String subscribe = "Suscribirse";
+  static const String unsubscribe = "Cancelar inscripción";
+  static const String error = "Error";
+  static const String cancelSubscription = "Cancelar inscripción";
+  static const String subscribeToFund = "Suscribirse";
+  static const String funds = "Fondos";
+  static const String history = "Historial";
+  static const String profile = "Perfil";
+  static const String transactionHistory = "Historial de transacciones";
+  static const String noTransactions = "No hay transacciones";
+  static const String amount = "Monto: ";
+  static const String name = "Nombre: ";
+  static const String balance = "Saldo: ";
+  static const String dataUser = "Datos del usuario";
+  static const String typeClient = "Tipo de cliente: ";
+  static const String cancelSubscriptionConfirm = "¿Estás seguro que deseas cancelar tu suscripción?";
+  static const String notificationMethod = "Seleccionar método de notificación";
+  static const String selectNotificationError = "Debes seleccionar un método de notificación";
+  static const String insufficientBalance = "No tienes saldo suficiente";
+  static const String accept = "Aceptar";
+  static const String confirm = "Confirmar";
+  static const String cancel = "Cancelar";
+  static const String email = "Email";
+  static const String sms = "SMS";
+  static const String balanceAfter = "Saldo restante: ";
+}
