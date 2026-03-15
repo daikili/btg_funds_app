@@ -34,7 +34,7 @@ Aplicación desarrollada en Flutter para la gestión de fondos (FPV/FIC) de clie
 - `lib/features/transactions`: Historial de movimientos.
 
 ## Ejecución
-1. Tener Flutter instalado.
+1. Tener Flutter 3.41.4 instalado.
 2. Ejecutar `flutter pub get` para instalar dependencias.
 3. Ejecutar el proyecto con `flutter run`.
 4. Ejecutar dart run build_runner watch -d para generar los archivos de código.
